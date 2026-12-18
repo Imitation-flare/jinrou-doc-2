@@ -1867,6 +1867,16 @@ jobs:
       select: null
       source: "人狼 ジャッジメント"
 
+  FoxHunter:
+      name: "殉狐者"
+      team: "妖狐陣営"
+      type: "背徳者系"
+      fortune: "村人"
+      psychic: "村人"
+      judge: "人"
+      select: null
+      source: "オリジナル"
+
 teams:
   Human: "村人陣営"
   Werewolf: "人狼陣営"
