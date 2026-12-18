@@ -1896,6 +1896,15 @@ jobs:
       wolfGuard: true
       vampireGuard: true
       source: "オリジナル"
+  Wolfmaniac:
+      name: "狼かぶれ"
+      team: "人狼陣営"
+      type: "狂人系"
+      fortune: "人狼"
+      psychic: "村人"
+      judge: "なし"
+      select: null
+      source: "オリジナル"
 
 teams:
   Human: "村人陣営"
