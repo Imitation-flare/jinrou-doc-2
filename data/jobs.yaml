@@ -1876,6 +1876,15 @@ jobs:
       judge: "人"
       select: null
       source: "オリジナル"
+  Comrade:
+      name: "共闘者"
+      team: "決闘者陣営"
+      type: "第三陣営系"
+      fortune: "村人"
+      psychic: "村人"
+      judge: "人"
+      select: "強制"
+      source: "オリジナル"
 
 teams:
   Human: "村人陣営"
@@ -1967,6 +1976,10 @@ subs:
     name: "宿敵"
     disp: "宿敵（役職名）"
     real: "宿敵（役職名）"
+  SharedFoe:
+    name: "盟友"
+    disp: "盟友（役職名）"
+    real: "盟友（役職名）"
 
 
 
