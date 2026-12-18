@@ -10,6 +10,19 @@
     <p>[[盟友]]としての勝利条件を満たすこと。</p>
   </section>
   <section>
+    <h2>ログ</h2>
+    <dl class="logs">
+      <dt>対象選択時</dt>
+      <dd>
+        <p class="log skill">○○は○○と共闘する運命を選びました。</p>
+      </dd>
+      <dt>盟友相手が決まったとき</dt>
+      <dd>
+        <p class="log skill">○○と○○は盟友になりました。</p>
+      </dd>
+    </dl>
+  </section>
+  <section>
     <h2>関連項目</h2>
     <ul>
       <li>[[決闘者]]</li>
