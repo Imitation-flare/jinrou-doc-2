@@ -1885,6 +1885,17 @@ jobs:
       judge: "人"
       select: "強制"
       source: "オリジナル"
+  HeavyGuard:
+      name: "重騎士"
+      team: "村人陣営"
+      type: "村人系"
+      fortune: "村人"
+      psychic: "村人"
+      judge: "人"
+      select: "強制"
+      wolfGuard: true
+      vampireGuard: true
+      source: "オリジナル"
 
 teams:
   Human: "村人陣営"
